@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: dockercontainerexamples-container
-          image: dcexample:v1
+          image: dcexample:v2
 
           imagePullPolicy: IfNotPresent
 
